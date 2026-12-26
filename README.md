@@ -28,7 +28,7 @@
 ## 🛠️ Skills & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,vscode,git,github&theme=dark" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=c++,vscode,git,github&theme=dark" alt="Tech Stack"/>
 </p>
 
 <p align="center">
