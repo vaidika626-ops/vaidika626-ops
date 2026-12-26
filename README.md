@@ -2,7 +2,7 @@
 # 👋 Hii Everyone! I'm Vaidika Acharya
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=MCA+Integrated+Student+%7C+IIPS+DAVV;Aspiring+Software+Engineer;Learning+C+Programming;Exploring+Problem+Solving;Building+My+Developer+Journey" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=MCA+Integrated+Student+%7C+IIPS+DAVV;Aspiring+Software+Engineer;Learning+C+%26+C%2B%2B;Exploring+HTML+CSS+%26+JavaScript;Learning+Data+Structures+%26+Algorithms;Building+My+Developer+Journey" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -15,51 +15,64 @@
 
 - 🎓 MCA Integrated Student at **IIPS, DAVV**
 - 📚 Currently pursuing **2nd Semester**
-- 💻 Currently learning **C++ Programming**
-- 🧠 Interested in Problem Solving and Data Structures
-- 🔧 Exploring Git & GitHub
+- 💻 Learning **C & C++ Programming**
+- 🌐 Exploring **HTML, CSS & JavaScript**
+- 🧠 Learning **Data Structures & Algorithms (DSA)**
+- 🔧 Using **VS Code, Git & GitHub**
 - 🎯 Aspiring **Software Engineer**
-- 🚀 Passionate about learning technology and building new things.
+- 🚀 Passionate about coding, problem-solving and continuous learning.
 
-**My Vision:** To become a skilled Software Engineer by developing strong programming fundamentals, problem-solving abilities and practical development skills.
+**My Vision:** To become a skilled Software Engineer by building strong programming fundamentals, mastering problem-solving and developing real-world projects.
 
 ---
 
 ## 🛠️ Skills & Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c++,vscode,git,github&theme=dark" alt="Tech Stack"/>
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp&theme=dark" alt="C and C++"/>
 </p>
 
-<p align="center">
-  <b>C++ Programming • VS Code • Git • GitHub</b>
+### 🌐 Web Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML CSS JavaScript"/>
+</p>
+
+### 🔧 Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="Tools"/>
 </p>
 
 ---
 
-## 📚 My Learning Journey
+## 📚 Currently Learning
 
-| Area | Current Status |
+| Technology | Status |
 |---|---|
 | C Programming | 🌱 Learning |
-| Programming Fundamentals | 🌱 Learning |
-| Problem Solving | 🌱 Learning |
+| C++ Programming | 🌱 Learning |
+| HTML | 🌱 Learning |
+| CSS | 🌱 Learning |
+| JavaScript | 🌱 Learning |
+| Data Structures & Algorithms | 🌱 Learning |
 | Git & GitHub | 🌱 Learning |
-| Data Structures & Algorithms |🌱 Learning |
-| C++ & OOP | 🌱 Learning |
-| Software Development | 🚀 Future Goal |
 
 ---
 
-## 🎯 Current Goals
+## 🎯 My Learning Roadmap
 
--  Strengthen C Programming fundamentals
--  Improve logical thinking and problem-solving
--  Learn Data Structures & Algorithms
--  Explore C++ and Object-Oriented Programming
--  Practice coding regularly
--  Build meaningful programming projects
--  Prepare for Software Engineering opportunities
+- [ ] Strengthen C and C++ fundamentals
+- [ ] Understand Object-Oriented Programming
+- [ ] Learn HTML and CSS
+- [ ] Explore JavaScript
+- [ ] Practice Data Structures & Algorithms
+- [ ] Improve logical thinking and problem-solving
+- [ ] Build Web Development Projects
+- [ ] Create meaningful programming projects
+- [ ] Prepare for Software Engineering opportunities
 
 ---
 
@@ -137,26 +150,26 @@
 
 ---
 
-## 🌱 2027 Goals
+## 🌟 My 2027 Goals
 
-- 💻 Become confident in programming fundamentals
-- 🧠 Develop strong problem-solving skills
-- 📚 Learn DSA step by step
-- 🔧 Improve Git and GitHub knowledge
-- 🚀 Create my first meaningful projects
-- 🎯 Move closer to my Software Engineer dream
+- 💻 Improve C++ programming skills
+- 🧠 Develop strong DSA and problem-solving abilities
+- 🌐 Learn Frontend Web Development
+- 📂 Build practical projects
+- 🔧 Maintain consistent GitHub contributions
+- 🚀 Grow towards becoming a Software Engineer
 
 ---
 
 ## 💡 Quote
 
 <p align="center">
-  <i>"Every expert was once a beginner. Every pro was once an amateur."</i>
+  <i>"Great things are built one line of code at a time."</i>
 </p>
 
 ---
 
-<h3 align="center">🌟 Learn • Code • Practice • Grow 🌟</h3>
+<h3 align="center">🌟 Learn • Code • Practice • Build • Grow 🌟</h3>
 
 <p align="center">
   <b>Thank You for Visiting My Profile!</b><br/>
