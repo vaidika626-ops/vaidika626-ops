@@ -14,8 +14,8 @@
 ## 🎓 About Me
 
 - 🎓 MCA Integrated Student at **IIPS, DAVV**
-- 📚 Currently pursuing **1st Semester**
-- 💻 Currently learning **C Programming**
+- 📚 Currently pursuing **2nd Semester**
+- 💻 Currently learning **C++ Programming**
 - 🧠 Interested in Problem Solving and Data Structures
 - 🔧 Exploring Git & GitHub
 - 🎯 Aspiring **Software Engineer**
@@ -45,21 +45,21 @@
 | Programming Fundamentals | 🌱 Learning |
 | Problem Solving | 🌱 Learning |
 | Git & GitHub | 🌱 Learning |
-| Data Structures & Algorithms | 🎯 Upcoming |
-| C++ & OOP | 🎯 Upcoming |
+| Data Structures & Algorithms |🌱 Learning |
+| C++ & OOP | 🌱 Learning |
 | Software Development | 🚀 Future Goal |
 
 ---
 
 ## 🎯 Current Goals
 
-- [ ] Strengthen C Programming fundamentals
-- [ ] Improve logical thinking and problem-solving
-- [ ] Learn Data Structures & Algorithms
-- [ ] Explore C++ and Object-Oriented Programming
-- [ ] Practice coding regularly
-- [ ] Build meaningful programming projects
-- [ ] Prepare for Software Engineering opportunities
+-  Strengthen C Programming fundamentals
+-  Improve logical thinking and problem-solving
+-  Learn Data Structures & Algorithms
+-  Explore C++ and Object-Oriented Programming
+-  Practice coding regularly
+-  Build meaningful programming projects
+-  Prepare for Software Engineering opportunities
 
 ---
 
@@ -137,7 +137,7 @@
 
 ---
 
-## 🌱 2026 Goals
+## 🌱 2027 Goals
 
 - 💻 Become confident in programming fundamentals
 - 🧠 Develop strong problem-solving skills
@@ -148,7 +148,7 @@
 
 ---
 
-## 💡 Favorite Quote
+## 💡 Quote
 
 <p align="center">
   <i>"Every expert was once a beginner. Every pro was once an amateur."</i>
