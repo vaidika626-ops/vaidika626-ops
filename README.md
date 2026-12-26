@@ -100,8 +100,6 @@
 
 ## 🏆 GitHub Trophies
 
-<h2 align="center">🏆 GitHub Trophies</h2>
-
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Vaidika626-ops&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="90%" alt="GitHub Trophies" />
 </p>
@@ -166,12 +164,6 @@
 ---
 
 ## 💡 Quote
-
-<p align="center">
-  <i>"Great things are built one line of code at a time."</i>
-</p>
-
----
 
 <h3 align="center">🌟 Learn • Code • Practice • Build • Grow 🌟</h3>
 
