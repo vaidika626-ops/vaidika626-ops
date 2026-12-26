@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <b>C Programming • VS Code • Git • GitHub</b>
+  <b>C++ Programming • VS Code • Git • GitHub</b>
 </p>
 
 ---
